@@ -111,7 +111,15 @@ Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete.
 1. O Sistema informa que o saldo é
 insuficiente.
 
-2. Volta ao passo 3 do Fluxo Principal.
+2. Volta ao passo 4 do Fluxo Principal.
+
+Fluxo de Exceção 2: 2a. O Sistema não tem bilhete suficiente.
+
+1. O Sistema informa que não tem bilhete para imprimir
+
+2. O Sistema não debita o valor.
+
+3. Volta ao passo 4 do Fluxo Principal.
 
 1.3.2 CSU03 – Solicitar troco
 
