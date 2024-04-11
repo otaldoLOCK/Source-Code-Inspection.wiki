@@ -47,9 +47,7 @@ Pontos de Inclusão N/D
 
 Pontos de Extensão N/D
 
-Fluxo Principal
-
-1. O Cliente insere uma nota de papelmoeda.
+1. O Cliente insere uma nota de papel-moeda.
 2. O Sistema mostra uma mensagem
 informando para o Cliente aguardar
 alguns instantes.
@@ -66,7 +64,7 @@ de Uso é encerrado.
 Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.
 
 
-1. O Sistema devolve a nota de papelmoeda.
+1. O Sistema devolve a nota de papel-moeda.
 2. Enquanto o Cliente não retirar a nota de
 papel-moeda, o Sistema informa que a
 nota de papel-moeda é inválida.
@@ -103,7 +101,9 @@ de transporte.
 2. O Sistema verifica o saldo e emite o
 bilhete.
 
-3. O sistema informa o saldo atual. Caso
+3. O Sistema debita o valor do Ticket no saldo
+
+4. O sistema informa o saldo atual. Caso
 de Uso é encerrado.
 
 Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete.
